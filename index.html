@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LIFEFLOW | Join Us</title>
+  <link rel="stylesheet" href="main.css">
+  <script src="register.js" defer></script>
+</head>
+<body>
+
+  <header class="navo">
+    <a href="index.html" class="logo">♥ LIFEFLOW</a>
+    <span class="nav-text">Every life matters.</span>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <span class="tag">♥ MAKE A DIFFERENCE</span>
+
+      <h1>Be the reason<br>
+        <span>someone smiles.</span>
+      </h1>
+
+      <p>
+        A small act of kindness can change someone's life.
+        Join LIFEFLOW and become a part of something meaningful.
+      </p>
+
+      <div class="benefits">
+        <p>♥ &nbsp; Help people who need support</p>
+        <p>♥ &nbsp; Become a part of a caring community</p>
+        <p>♥ &nbsp; Make every little effort count</p>
+      </div>
+
+      <div class="quote">
+        "Together, we can make a difference."
+      </div>
+    </section>
+
+    <section class="form-card">
+      <div class="heart-icon">♥</div>
+
+      <h2>Create Your Account</h2>
+      <p class="subtitle">Start your journey with LIFEFLOW.</p>
+
+      <form id="registerForm">
+
+        <label for="name">Full Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your full name"
+          minlength="2"
+          required
+        >
+
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+        >
+
+        <label for="phone">Phone Number</label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          placeholder="Enter your phone number"
+          pattern="[0-9+\s()-]{10,16}"
+          required
+        >
+
+        <label for="role">I want to join as</label>
+        <select id="role" name="role" required>
+          <option value="">Select your role</option>
+          <option value="Donor">Donor</option>
+          <option value="Volunteer">Volunteer</option>
+          <option value="Supporter">Supporter</option>
+        </select>
+
+        <button type="submit" id="submitBtn">
+          Register Now <span>→</span>
+        </button>
+
+        <p id="message" role="status"></p>
+
+      </form>
+
+      <p class="terms">
+        By joining, you agree to support our community with kindness.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>♥ LIFEFLOW | Small acts. Big impact.</p>
+  </footer>
+
+</body>
+</html>
